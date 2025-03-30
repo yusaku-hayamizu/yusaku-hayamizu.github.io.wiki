@@ -1,5 +1,4 @@
-Welcome to the yusaku-hayamizu.github.io wiki!
+Welcome to the Yusaku Hayamizu wiki!
 
-# Test 
+# Test
 ## Hello
-## Good morning
